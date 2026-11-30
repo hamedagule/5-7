@@ -7,17 +7,27 @@
 		"sideBarTitle.foreground": "#bbbbbb",
 
 
-		"editor.selectionBackground":"#5f5f5f",
-    	"editor.selectionForeground":"#ffffff",
-		
-		"editor.selectionHighlightBackground": "#ff000000",
-		"editor.selectionHighlightBorder": "#ff000000",
+		"editor.selectionBackground":"#6a6a6a8f",
+    	"editor.selectionForeground":"#ff000000",
+	
+		//invis
+		"editor.selectionHighlightBackground": "#17171700",
+		"editor.selectionHighlightBorder": "#00ffa200",
+		//invis
 
-		"editor.wordHighlightBackground": "#ffffff42",
-		"editor.wordHighlightBorder":"#ffffff00",
+
+		"editor.wordHighlightBackground": "#ffffff2c",
+		"editor.wordHighlightBorder":"#ffc13200",
 		
-		"editor.wordHighlightStrongBackground": "#ffffff5b",
-		"editor.wordHighlightStrongBorder":"#ffffff00",
+		"editor.wordHighlightStrongBackground": "#ffffff2c",
+		"editor.wordHighlightStrongBorder":"#ffc13200",
+
+		// // Highlights for the word under the cursor
+		// "editor.wordHighlightTextBackground": "#00ff73cb",   // plain text occurrences
+		// "editor.wordHighlightTextBorder": "#00ff4c",
+
+
+
 
 
 		"sideBar.background": "#24212b",        
@@ -93,8 +103,6 @@
 	"namespace": "#bbfff8",
 	"enum":"#dae7aa",
 	"enumMember":"#dae7aa",
-
-
 
   },
 	"tokenColors": [
